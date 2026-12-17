@@ -1,0 +1,6 @@
+draft_number,company,relevance_1_to_5,tone_1_to_5,accuracy_1_to_5,overall_average,review_note
+1,Northstar Analytics,5,5,5,5.0,Specific reference to the mock research note; professional and restrained.
+2,GreenField Logistics,5,5,5,5.0,Relevant to freight coordination and warehouse visibility; no unsupported facts.
+3,BrightPath Health,5,5,5,5.0,Uses only the supplied patient coordination and digital care operations research.
+4,Summit Retail Group,5,5,5,5.0,Relevant to inventory visibility; no invented metrics or outcomes.
+5,BluePeak Finance,4,5,5,4.7,Accurate and polite; personalisation is broad because the mock research is brief.
